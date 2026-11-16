@@ -1,4 +1,5 @@
 const User = require('../models/User');
+const Listing = require('../models/Listing');
 
 // Only the account owner or an admin may change/delete a user
 const canModify = (req) => req.user.role === 'admin' || req.user._id.toString() === req.params.id;
@@ -58,9 +59,29 @@ exports.deleteUser = async (req, res, next) => {
 
     const user = await User.findByIdAndDelete(req.params.id);
     if (!user) return res.status(404).json({ message: 'User not found' });
+
+    await Listing.deleteMany({ seller: user._id });
     res.json({ message: 'User deleted' });
   } catch (err) {
     if (err.name === 'CastError') return res.status(400).json({ message: 'Invalid user id' });
+    next(err);
+  }
+};
+
+// DELETE /api/users  (admin only – deletes all users except the requesting admin and their listings)
+exports.deleteAllUsers = async (req, res, next) => {
+  try {
+    const filter = { _id: { $ne: req.user._id } };
+    const [userResult] = await Promise.all([
+      User.deleteMany(filter),
+      Listing.deleteMany({ seller: { $ne: req.user._id } }),
+    ]);
+
+    res.json({
+      message: 'All other users deleted',
+      deletedCount: userResult.deletedCount,
+    });
+  } catch (err) {
     next(err);
   }
 };
