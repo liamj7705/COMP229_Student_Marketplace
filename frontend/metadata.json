@@ -1,0 +1,6 @@
+{
+  "name": "ColtCart — Centennial Student Marketplace",
+  "description": "Verified peer-to-peer marketplace for Centennial College students to buy, sell, rent, and trade textbooks, electronics, and campus essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
