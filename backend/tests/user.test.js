@@ -87,6 +87,22 @@ describe('User API (/api/users)', () => {
     expect(me.status).toBe(401);
   });
 
+  test("deleting a user also deletes that user's listings", async () => {
+    const { user, token } = await registerUser();
+    const other = await registerUser({ email: 'other@my.centennialcollege.ca' });
+    const listing = { title: 'Desk Lamp', description: 'Works well', category: 'furniture', price: 15 };
+    await request(app).post('/api/listings').set('Authorization', `Bearer ${token}`).send(listing);
+    await request(app).post('/api/listings').set('Authorization', `Bearer ${other.token}`).send(listing);
+
+    const res = await request(app).delete(`/api/users/${user._id}`).set('Authorization', `Bearer ${token}`);
+    expect(res.body.listingsDeleted).toBe(1);
+
+    // only the other user's listing is left
+    const all = await request(app).get('/api/listings');
+    expect(all.body.total).toBe(1);
+    expect(all.body.listings[0].seller.name).toBe('Test Student');
+  });
+
   test('admin can delete any user', async () => {
     const { user } = await registerUser();
     const admin = await registerAdmin();
