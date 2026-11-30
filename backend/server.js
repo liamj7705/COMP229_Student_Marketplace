@@ -1,6 +1,7 @@
 require('dotenv').config();
 const express = require('express');
 const cors = require('cors');
+const compression = require('compression');
 const connectDB = require('./config/db');
 
 const authRoutes = require('./routes/authRoutes');
@@ -9,8 +10,22 @@ const listingRoutes = require('./routes/listingRoutes');
 
 const app = express();
 
+// CORS: which websites may call this API.
+// CLIENT_URL = comma-separated list, e.g. "https://coltcart.vercel.app,http://localhost:5173"
+// If CLIENT_URL is not set, every website is allowed (handy during development).
+const allowedOrigins = (process.env.CLIENT_URL || '')
+  .split(',')
+  .map((url) => url.trim().replace(/\/$/, ''))
+  .filter(Boolean);
+
+app.use(
+  cors({
+    origin: allowedOrigins.length ? allowedOrigins : true,
+  })
+);
+
 // Middleware
-app.use(cors());
+app.use(compression()); // gzip responses so they download faster
 app.use(express.json());
 
 // Health check
