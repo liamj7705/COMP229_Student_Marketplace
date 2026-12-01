@@ -8,6 +8,12 @@ Express + MongoDB (Mongoose) backend using the MVC structure, with JWT authentic
 3. `npm run dev` (auto-restart) or `npm start`
 4. Open http://localhost:5000 to check that the API is running.
 
+## Data scripts
+- `npm run seed`: adds sample users and listings (password for all sample users: `password123`)
+- `npm run cleanup`: shows listings whose seller account no longer exists. Add `-- --delete` to delete them.
+
+Deleting a user through the API also deletes that user's listings.
+
 ## Testing
 `npm test` runs the unit tests in `tests/` (Jest + Supertest). They use a temporary in-memory MongoDB, so the real database is never touched.
 - `auth.test.js`: register, login, current user
