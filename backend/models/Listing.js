@@ -63,6 +63,14 @@ const listingSchema = new mongoose.Schema(
   { timestamps: true }
 );
 
+// Indexes make the most common queries fast, so MongoDB doesn't scan every listing:
+// - marketplace page: status (+ optional listingType / category), newest first
+// - "My Listings" page and deleting a user's listings: seller
+listingSchema.index({ status: 1, createdAt: -1 });
+listingSchema.index({ status: 1, listingType: 1, createdAt: -1 });
+listingSchema.index({ status: 1, category: 1, createdAt: -1 });
+listingSchema.index({ seller: 1, createdAt: -1 });
+
 // Rules that depend on listingType. Runs on create and on every save (update).
 listingSchema.pre('validate', function () {
   if (this.listingType === 'trade') {
