@@ -8,6 +8,12 @@ Express + MongoDB (Mongoose) backend using the MVC structure, with JWT authentic
 3. `npm run dev` (auto-restart) or `npm start`
 4. Open http://localhost:5000 to check that the API is running.
 
+## Testing
+`npm test` runs the unit tests in `tests/` (Jest + Supertest). They use a temporary in-memory MongoDB, so the real database is never touched.
+- `auth.test.js`: register, login, current user
+- `user.test.js`: user CRUD and permissions
+- `listing.test.js`: listing CRUD, filters, search and permissions
+
 ## Folder structure
 ```
 config/db.js                  MongoDB connection

@@ -36,8 +36,12 @@ app.use((err, req, res, next) => {
 
 const PORT = process.env.PORT || 5000;
 
-connectDB().then(() => {
-  app.listen(PORT, () => console.log(`Server running on http://localhost:${PORT}`));
-});
+// Only connect and start listening when run directly (npm start / npm run dev).
+// Tests import the app without starting the server or touching the real database.
+if (require.main === module) {
+  connectDB().then(() => {
+    app.listen(PORT, () => console.log(`Server running on http://localhost:${PORT}`));
+  });
+}
 
 module.exports = app;
