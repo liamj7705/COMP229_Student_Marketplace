@@ -8,6 +8,23 @@ Express + MongoDB (Mongoose) backend using the MVC structure, with JWT authentic
 3. `npm run dev` (auto-restart) or `npm start`
 4. Open http://localhost:5000 to check that the API is running.
 
+## Data scripts
+- `npm run seed`: adds sample users and listings (password for all sample users: `password123`)
+- `npm run cleanup`: shows listings whose seller account no longer exists. Add `-- --delete` to delete them.
+
+Deleting a user through the API also deletes that user's listings.
+
+## Performance & CORS
+- **Indexes** on listings (`status` + `createdAt`, `listingType`, `category`, `seller`) so the marketplace and My Listings queries use an index instead of scanning every listing.
+- **gzip compression** on responses (the listings response is about 70% smaller).
+- **CORS:** set `CLIENT_URL` (comma-separated) to allow only the frontend, e.g. `CLIENT_URL=https://your-frontend.vercel.app,http://localhost:5173`. If it is not set, every website is allowed.
+
+## Testing
+`npm test` runs the unit tests in `tests/` (Jest + Supertest). They use a temporary in-memory MongoDB, so the real database is never touched.
+- `auth.test.js`: register, login, current user
+- `user.test.js`: user CRUD and permissions
+- `listing.test.js`: listing CRUD, filters, search and permissions
+
 ## Folder structure
 ```
 config/db.js                  MongoDB connection

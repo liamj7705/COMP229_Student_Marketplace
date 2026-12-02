@@ -3,6 +3,7 @@ const fs = require('fs');
 const path = require('path');
 const express = require('express');
 const cors = require('cors');
+const compression = require('compression');
 const connectDB = require('./config/db');
 
 const authRoutes = require('./routes/authRoutes');
@@ -11,8 +12,22 @@ const listingRoutes = require('./routes/listingRoutes');
 
 const app = express();
 
+// CORS: which websites may call this API.
+// CLIENT_URL = comma-separated list, e.g. "https://coltcart.vercel.app,http://localhost:5173"
+// If CLIENT_URL is not set, every website is allowed (handy during development).
+const allowedOrigins = (process.env.CLIENT_URL || '')
+  .split(',')
+  .map((url) => url.trim().replace(/\/$/, ''))
+  .filter(Boolean);
+
+app.use(
+  cors({
+    origin: allowedOrigins.length ? allowedOrigins : true,
+  })
+);
+
 // Middleware
-app.use(cors());
+app.use(compression()); // gzip responses so they download faster
 app.use(express.json({ limit: '10mb' }));
 
 // Health check
@@ -56,8 +71,12 @@ app.use((err, req, res, next) => {
 
 const PORT = process.env.PORT || 5000;
 
-connectDB().then(() => {
-  app.listen(PORT, () => console.log(`Server running on http://localhost:${PORT}`));
-});
+// Only connect and start listening when run directly (npm start / npm run dev).
+// Tests import the app without starting the server or touching the real database.
+if (require.main === module) {
+  connectDB().then(() => {
+    app.listen(PORT, () => console.log(`Server running on http://localhost:${PORT}`));
+  });
+}
 
 module.exports = app;
