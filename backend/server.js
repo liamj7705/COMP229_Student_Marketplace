@@ -30,7 +30,11 @@ app.use(express.json());
 
 // Health check
 app.get('/', (req, res) => {
-  res.json({ message: 'COLTCART API is running' });
+  res.json({
+    message: 'Welcome to the ColtCart API - Centennial College Student Marketplace',
+    status: 'running',
+    version: '1.1.0',
+  });
 });
 
 // Routes
