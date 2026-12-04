@@ -31,8 +31,12 @@ app.use(compression()); // gzip responses so they download faster
 app.use(express.json({ limit: '10mb' }));
 
 // Health check
-app.get('/api/health', (req, res) => {
-  res.json({ message: 'COLTCART API is running' });
+app.get('/', (req, res) => {
+  res.json({
+    message: 'Welcome to the ColtCart API - Centennial College Student Marketplace',
+    status: 'running',
+    version: '1.1.0',
+  });
 });
 
 // Routes
