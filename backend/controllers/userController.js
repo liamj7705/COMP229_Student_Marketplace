@@ -68,3 +68,21 @@ exports.deleteUser = async (req, res, next) => {
     next(err);
   }
 };
+
+// DELETE /api/users  (admin only – deletes all users except the requesting admin and their listings)
+exports.deleteAllUsers = async (req, res, next) => {
+  try {
+    const filter = { _id: { $ne: req.user._id } };
+    const [userResult] = await Promise.all([
+      User.deleteMany(filter),
+      Listing.deleteMany({ seller: { $ne: req.user._id } }),
+    ]);
+
+    res.json({
+      message: 'All other users deleted',
+      deletedCount: userResult.deletedCount,
+    });
+  } catch (err) {
+    next(err);
+  }
+};

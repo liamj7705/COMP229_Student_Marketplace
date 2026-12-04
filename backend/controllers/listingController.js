@@ -44,7 +44,9 @@ exports.getListings = async (req, res, next) => {
     if (listingType) filter.listingType = listingType;
     if (category) filter.category = category;
     if (condition) filter.condition = condition;
-    filter.status = status || 'available'; // show available items by default
+    if (status !== 'all') {
+      filter.status = status || 'available'; // show available items by default
+    }
 
     if (minPrice || maxPrice) {
       filter.price = {};

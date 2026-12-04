@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-subtle": "#F4F4F4", "surface-container": "#f0eded", "surface-tint": "#2d6099", "on-secondary-container": "#616700", "on-background": "#1b1c1c", "danger-alert": "#D32F2F", "inverse-primary": "#a2c9ff", "inverse-on-surface": "#f3f0f0", "surface-dim": "#dcd9d9", "tertiary-fixed": "#93f2f2", "surface-container-low": "#f6f3f2", "tertiary-container": "#004c4c", "secondary": "#5d6300", "on-primary-container": "#85b4f1", "secondary-container": "#dee942", "error-container": "#ffdad6", "error": "#ba1a1a", "tertiary-fixed-dim": "#76d6d5", "tertiary": "#003434", "primary-fixed": "#d3e4ff", "on-secondary-fixed-variant": "#464a00", "on-secondary-fixed": "#1b1d00", "inverse-surface": "#303030", "on-surface": "#1b1c1c", "outline-variant": "#c2c6d1", "verified-teal": "#0A7E76", "primary-fixed-dim": "#a2c9ff", "on-secondary": "#ffffff", "secondary-fixed": "#e1ec45", "on-primary-fixed-variant": "#07487f", "on-primary": "#ffffff", "campus-gold": "#E5A823", "surface-container-highest": "#e4e2e1", "on-error-container": "#93000a", "secondary-fixed-dim": "#c4cf27", "surface-container-high": "#eae8e7", "surface-bright": "#fbf9f8", "on-tertiary-container": "#5fc0bf", "on-primary-fixed": "#001c38", "primary-container": "#00457c", "background": "#fbf9f8", "surface-container-lowest": "#ffffff", "primary": "#002e56", "surface-variant": "#e4e2e1", "on-surface-variant": "#424750", "on-tertiary": "#ffffff", "surface": "#fbf9f8", "on-tertiary-fixed": "#002020", "outline": "#727781", "on-error": "#ffffff", "on-tertiary-fixed-variant": "#004f4f" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-xs": "0.25rem", "space-sm": "0.5rem", "space-xl": "2rem", "margin-desktop": "2.5rem", "space-md": "1rem", "margin": "1rem", "space-lg": "1.5rem", "space-2xl": "3rem", "margin-tablet": "1.5rem", "gutter-desktop": "1.5rem", "gutter": "1rem" }, "fontFamily": { "body-md": ["Inter"], "headline-lg-mobile": ["Plus Jakarta Sans"], "label-lg": ["Inter"], "body-sm": ["Inter"], "body-lg": ["Inter"], "display-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "label-md": ["Inter"], "price-tag": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"] }, "fontSize": { "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-lg-mobile": ["26px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "price-tag": ["22px", { "lineHeight": "26px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700" }] } } } };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/95 backdrop-blur-md shadow-[0_1px_8px_rgba(0,46,86,0.06)]"><div class="h-20 max-w-[1280px] mx-auto px-margin-desktop flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-md shrink-0"><a class="flex items-center gap-space-sm" data-path="marketplace-home" href="#"><img alt="ColtCart Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDHo0QR1ejtpDfjISbOdk2ZYNVP91LssMu_Dhs5mqgEBbefW_K3ufQIZJ8e_KBvv_xp1aGBw4npj1lYYBMCu6FwV1cxrb5ssAfrdCtYJ84XghutNVnr920cITmfXdkgPszbYM7aZJoN1Lz41MOpjSSD0qSWP6LDnE18v9vRZgweb7N7Z11xOkn_wk175zReauVybpCScotvoKtBCd_02SPhTvQUeA40KzJOP6W4LcTT"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight font-bold">Colt<span class="text-verified-teal">Cart</span></span><span class="font-label-md text-label-md text-outline uppercase tracking-wider -mt-1">Centennial College</span></div></a><div class="h-6 w-px bg-outline-variant/40 ml-space-xs hidden xl:block"></div><div class="relative hidden xl:flex items-center"><div class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface hover:bg-surface-container cursor-pointer transition-colors"><span class="material-symbols-outlined text-verified-teal text-[18px]">school</span><span class="font-label-md text-label-md text-on-surface font-medium">Progress Campus</span><span class="material-symbols-outlined text-on-surface-variant text-[16px]">expand_more</span></div></div></div><div class="flex-1 max-w-xl mx-auto hidden lg:block"><div class="relative flex items-center"><span class="material-symbols-outlined absolute left-3 text-outline text-[20px]">search</span><input class="w-full pl-10 pr-24 py-2 bg-surface-container-lowest rounded-full font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary shadow-[0_1px_3px_rgba(0,69,124,0.06)]" placeholder="Search course textbooks, tech, commuter gear, supplies..." type="text"/><div class="absolute right-2 flex items-center gap-1.5"><span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-md text-label-md">ISBN / Code</span></div></div></div><nav class="hidden 2xl:flex items-center gap-space-lg shrink-0" data-active-classes="text-primary font-bold border-b-2 border-primary"><a class="text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg transition-colors py-1" data-path="marketplace-home" href="#">Browse Marketplace</a><a class="text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg transition-colors py-1" data-path="category-directory" href="#">Categories</a><a class="text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg transition-colors py-1" data-path="how-it-works" href="#">How it Works</a><a class="text-on-surface-variant hover:text-on-surface font-label-lg text-label-lg transition-colors py-1" data-path="safe-meetup-zones" href="#">Campus Safety &amp; Meetups</a></nav><div class="flex items-center gap-space-md shrink-0"><a class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-lg bg-secondary-container hover:bg-secondary-fixed text-primary font-headline-sm text-label-lg font-bold shadow-[0_1px_3px_rgba(0,69,124,0.08)] hover:shadow-md transition-all gap-1.5" data-path="post-new-listing" href="#"><span class="material-symbols-outlined text-[20px]">add_circle</span><span>Post a Listing</span></a><div class="flex items-center gap-2"><button class="w-9 h-9 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container-low transition-colors relative"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-danger-alert"></span></button><div class="flex items-center gap-2 pl-2 border-l border-outline-variant/50"><div class="relative"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-verified-teal/30" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPzOdhjRJDYZPXSQVpuOXAB56bpeHbX17bsxjSCaB4EDFtRzGLXSawLX5RthSh-oXCcF5pah2YwwqwJPS3gjxVacRglKRyrJXRF5Xi_wUgbU_sXl0j0f-RumkYlym8ft7YgaXK_bE5MfKU3YrZ66Y1DKolWxUtSkOepuVcR71ReLTSNq0ZtZBQNlpeeCjqqv0LgCs1rnhgJpgbS8J2aIFc8Kp9WMNl6tsroBDU9WNk"/><span class="absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 rounded-full bg-verified-teal border-2 border-surface flex items-center justify-center"><span class="material-symbols-outlined text-surface text-[10px]">check</span></span></div><div class="hidden md:flex flex-col"><span class="font-label-md text-label-md text-on-surface font-bold leading-tight">Student Account</span><span class="font-label-md text-[11px] text-verified-teal font-semibold flex items-center gap-0.5"><span class="material-symbols-outlined text-[12px]">verified</span>myCentennial Verified</span></div></div></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-20rem)]"><div class="flex flex-col w-full">
+<!-- Top Progress Indicator & Micro-header Context -->
+<div class="w-full bg-surface-container-low py-space-sm">
+<div class="max-w-[1280px] mx-auto px-margin-tablet lg:px-margin-desktop flex items-center justify-between">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md">
+<a class="hover:text-primary transition-colors flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-[16px]">arrow_back</span>
+<span>Marketplace</span>
+</a>
+<span>/</span>
+<span class="text-on-surface font-semibold">Post New Listing</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-verified-teal/10 text-verified-teal font-label-md text-[11px] font-bold">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+          myCentennial SSO Active
+        </span>
+</div>
+</div>
+</div>
+<!-- Main Grid Workspace -->
+<div class="w-full max-w-[1280px] mx-auto px-margin-tablet lg:px-margin-desktop py-space-xl">
+<!-- Header Block -->
+<div class="mb-space-xl">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary font-label-md text-label-md font-bold mb-space-xs">
+<span class="material-symbols-outlined text-[16px]">add_circle</span>
+<span>ColtCart Peer Exchange</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight">List an Item or Service</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-1 max-w-2xl">
+        Reach over 25,000 Centennial College students across Progress, Morningside, Ashtonbee &amp; SAC campuses. Verified college accounts only.
+      </p>
+</div>
+<!-- 12-Column Responsive Layout -->
+<form class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl" id="createListingForm" onsubmit="event.preventDefault(); handleFormSubmit();">
+<!-- Left / Main Form Column (8 cols) -->
+<div class="lg:col-span-8 flex flex-col gap-space-xl">
+<!-- 1. Listing Type Selector -->
+<section class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+<div class="flex items-center justify-between mb-space-sm">
+<div>
+<span class="font-label-md text-label-md text-primary font-bold uppercase tracking-wider">01 • Transaction Model</span>
+<h2 class="font-headline-sm text-headline-sm text-primary">Listing Type</h2>
+</div>
+<span class="material-symbols-outlined text-outline">sync_alt</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+            Specify how fellow students acquire this item or service. Validation rules adapt in real-time to Centennial commerce schema.
+          </p>
+<!-- Type Grid Options -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-sm" id="listingTypeSelector">
+<label class="relative flex flex-col p-space-md rounded-lg cursor-pointer transition-all bg-primary text-on-primary shadow-sm" data-type="sale">
+<input checked="" class="sr-only" name="listingType" type="radio" value="sale"/>
+<div class="flex items-center justify-between mb-2">
+<span class="material-symbols-outlined text-[24px]">shopping_cart</span>
+<span class="material-symbols-outlined text-[18px] type-check" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<span class="font-headline-sm text-[16px] font-bold">Sale</span>
+<span class="font-body-sm text-[11px] opacity-80 mt-0.5">Fixed 1-time CAD price</span>
+</label>
+<label class="relative flex flex-col p-space-md rounded-lg cursor-pointer transition-all bg-surface-container-low text-on-surface hover:bg-surface-container" data-type="rent">
+<input class="sr-only" name="listingType" type="radio" value="rent"/>
+<div class="flex items-center justify-between mb-2">
+<span class="material-symbols-outlined text-[24px]">event_repeat</span>
+<span class="material-symbols-outlined text-[18px] type-check opacity-0">check_circle</span>
+</div>
+<span class="font-headline-sm text-[16px] font-bold">Rent</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant mt-0.5">Hourly, daily, monthly</span>
+</label>
+<label class="relative flex flex-col p-space-md rounded-lg cursor-pointer transition-all bg-surface-container-low text-on-surface hover:bg-surface-container" data-type="trade">
+<input class="sr-only" name="listingType" type="radio" value="trade"/>
+<div class="flex items-center justify-between mb-2">
+<span class="material-symbols-outlined text-[24px]">swap_horiz</span>
+<span class="material-symbols-outlined text-[18px] type-check opacity-0">check_circle</span>
+</div>
+<span class="font-headline-sm text-[16px] font-bold">Trade</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant mt-0.5">Zero cash barter</span>
+</label>
+<label class="relative flex flex-col p-space-md rounded-lg cursor-pointer transition-all bg-surface-container-low text-on-surface hover:bg-surface-container" data-type="service">
+<input class="sr-only" name="listingType" type="radio" value="service"/>
+<div class="flex items-center justify-between mb-2">
+<span class="material-symbols-outlined text-[24px]">handshake</span>
+<span class="material-symbols-outlined text-[18px] type-check opacity-0">check_circle</span>
+</div>
+<span class="font-headline-sm text-[16px] font-bold">Service</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant mt-0.5">Tutoring, tech repair</span>
+</label>
+</div>
+<!-- Dynamic Type Banner Note -->
+<div class="mt-space-md p-space-sm rounded-lg bg-surface-container-low flex items-start gap-space-sm transition-all" id="listingTypeNotice">
+<span class="material-symbols-outlined text-verified-teal text-[20px] mt-0.5">info</span>
+<span class="font-body-sm text-body-sm text-on-surface" id="listingTypeNoticeText">
+<strong>Sale Listing:</strong> Specify a direct CAD price. All purchases comply with standard campus exchange guidelines.
+            </span>
+</div>
+</section>
+<!-- 2. Basic Details -->
+<section class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+<span class="font-label-md text-label-md text-primary font-bold uppercase tracking-wider">02 • Core Attributes</span>
+<h2 class="font-headline-sm text-headline-sm text-primary mb-space-md">Item Overview</h2>
+<!-- Listing Title -->
+<div class="mb-space-md">
+<div class="flex items-center justify-between mb-1.5">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold" for="listingTitle">
+                Listing Title <span class="text-danger-alert">*</span>
+</label>
+<span class="font-label-md text-[11px] text-on-surface-variant">
+<span class="font-bold text-primary" id="titleCounter">0</span>/120 characters
+              </span>
+</div>
+<input class="w-full px-space-md py-2.5 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest shadow-sm transition-all" id="listingTitle" maxlength="120" placeholder="e.g. COMP 214 Textbook - Database Concepts 8th Ed with Lab Code" required="" type="text"/>
+<p class="font-body-sm text-[11px] text-on-surface-variant mt-1">Include brand, course edition, or exact model name for fast student discovery.</p>
+</div>
+<!-- Category Selector (Strict Enum) -->
+<div class="mb-space-md">
+<label class="block font-label-lg text-label-lg text-on-surface font-semibold mb-1.5">
+              ColtCart Category <span class="text-danger-alert">*</span>
+</label>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-2" id="categoryGrid">
+<button class="category-btn flex items-center gap-2 p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface text-left transition-colors" data-cat="textbook" type="button">
+<span class="material-symbols-outlined text-[18px] text-verified-teal">menu_book</span>
+<span class="font-label-md text-label-md font-medium">Textbook</span>
+</button>
+<button class="category-btn flex items-center gap-2 p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface text-left transition-colors" data-cat="electronics" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">devices</span>
+<span class="font-label-md text-label-md font-medium">Electronics</span>
+</button>
+<button class="category-btn flex items-center gap-2 p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface text-left transition-colors" data-cat="furniture" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">chair</span>
+<span class="font-label-md text-label-md font-medium">Furniture</span>
+</button>
+<button class="category-btn flex items-center gap-2 p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface text-left transition-colors" data-cat="clothing" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">apparel</span>
+<span class="font-label-md text-label-md font-medium">Clothing</span>
+</button>
+<button class="category-btn flex items-center gap-2 p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface text-left transition-colors" data-cat="school supplies" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">draw</span>
+<span class="font-label-md text-label-md font-medium">School Supplies</span>
+</button>
+<button class="category-btn flex items-center gap-2 p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface text-left transition-colors" data-cat="digital" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">developer_board</span>
+<span class="font-label-md text-label-md font-medium">Digital</span>
+</button>
+<button class="category-btn flex items-center gap-2 p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface text-left transition-colors" data-cat="other" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">category</span>
+<span class="font-label-md text-label-md font-medium">Other</span>
+</button>
+</div>
+<input id="selectedCategoryInput" name="category" type="hidden" value=""/>
+</div>
+<!-- 3. Conditional Category Fields (Textbook Exclusive) -->
+<div class="hidden mt-space-md p-space-md rounded-lg bg-surface-container-low transition-all" id="textbookFieldsContainer">
+<div class="flex items-center gap-2 mb-space-sm text-verified-teal">
+<span class="material-symbols-outlined text-[20px]">auto_stories</span>
+<span class="font-label-lg text-label-lg font-bold">Textbook Academic Meta</span>
+<span class="ml-auto font-label-md text-[11px] px-2 py-0.5 rounded-full bg-verified-teal/15 text-verified-teal font-semibold">Boosts Peer Matches</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1" for="isbnField">
+                  ISBN-10 / ISBN-13 (Optional)
+                </label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-outline text-[18px]">barcode</span>
+<input class="w-full pl-9 pr-3 py-2 rounded-lg bg-surface-container-lowest font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none shadow-sm" id="isbnField" name="isbn" placeholder="978-0134876924" type="text"/>
+</div>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Located on back barcode or copyright page</span>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1" for="courseCodeField">
+                  Centennial Course Code (Optional)
+                </label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-outline text-[18px]">school</span>
+<input class="w-full pl-9 pr-3 py-2 rounded-lg bg-surface-container-lowest font-body-md text-body-md text-on-surface placeholder:text-outline uppercase focus:outline-none shadow-sm" id="courseCodeField" name="courseCode" placeholder="COMP-214, MATH-185, COMM-170" type="text"/>
+</div>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Matches students enrolled in the same course CRN</span>
+</div>
+</div>
+</div>
+<!-- Item Condition (Strict Enum) -->
+<div class="mt-space-md">
+<label class="block font-label-lg text-label-lg text-on-surface font-semibold mb-2">
+              Item Condition <span class="text-danger-alert">*</span>
+</label>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-2" id="conditionRadios">
+<label class="flex flex-col p-3 rounded-lg bg-surface-container-low cursor-pointer transition-colors hover:bg-surface-container">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-lg text-label-lg font-bold text-on-surface capitalize">New</span>
+<input checked="" class="accent-primary" name="condition" type="radio" value="new"/>
+</div>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Sealed, pristine, unused</span>
+</label>
+<label class="flex flex-col p-3 rounded-lg bg-surface-container-low cursor-pointer transition-colors hover:bg-surface-container">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-lg text-label-lg font-bold text-on-surface capitalize">Like New</span>
+<input class="accent-primary" name="condition" type="radio" value="like new"/>
+</div>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Flawless, minimal signs</span>
+</label>
+<label class="flex flex-col p-3 rounded-lg bg-surface-container-low cursor-pointer transition-colors hover:bg-surface-container">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-lg text-label-lg font-bold text-on-surface capitalize">Good</span>
+<input class="accent-primary" name="condition" type="radio" value="good"/>
+</div>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Fully functional, light wear</span>
+</label>
+<label class="flex flex-col p-3 rounded-lg bg-surface-container-low cursor-pointer transition-colors hover:bg-surface-container">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-lg text-label-lg font-bold text-on-surface capitalize">Fair</span>
+<input class="accent-primary" name="condition" type="radio" value="fair"/>
+</div>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Noticeable wear, fully usable</span>
+</label>
+</div>
+</div>
+</section>
+<!-- 4. Pricing & Transaction -->
+<section class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+<span class="font-label-md text-label-md text-primary font-bold uppercase tracking-wider">03 • Valuation &amp; Terms</span>
+<h2 class="font-headline-sm text-headline-sm text-primary mb-space-md">Financials &amp; Terms</h2>
+<div class="grid grid-cols-1 sm:grid-cols-12 gap-space-md items-start">
+<!-- Price Input -->
+<div class="sm:col-span-6" id="priceFieldWrapper">
+<label class="block font-label-lg text-label-lg text-on-surface font-semibold mb-1.5" for="priceInput">
+                Asking Price (CAD) <span class="text-danger-alert" id="priceRequiredMarker">*</span>
+</label>
+<div class="relative flex items-center">
+<span class="absolute left-3 font-headline-sm text-primary font-bold">CA$</span>
+<input class="w-full pl-12 pr-4 py-2.5 rounded-lg bg-surface-container-low font-price-tag text-price-tag text-primary placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest shadow-sm" id="priceInput" min="0" name="price" placeholder="0.00" required="" step="0.01" type="number"/>
+</div>
+<span class="font-body-sm text-[11px] text-on-surface-variant mt-1 block" id="priceFieldHint">Students typically price textbooks 30-50% below bookstore.</span>
+</div>
+<!-- Price Unit Dropdown -->
+<div class="sm:col-span-6" id="priceUnitWrapper">
+<label class="block font-label-lg text-label-lg text-on-surface font-semibold mb-1.5" for="priceUnitSelect">
+                Billing Cadence / Unit
+              </label>
+<div class="relative">
+<select class="w-full px-space-md py-2.5 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface focus:outline-none appearance-none cursor-pointer shadow-sm" id="priceUnitSelect" name="priceUnit">
+<option selected="" value="fixed">One-time Fixed Price</option>
+<option value="hour">Per Hour (/hr)</option>
+<option value="day">Per Day (/day)</option>
+<option value="week">Per Week (/wk)</option>
+<option value="month">Per Month (/mo)</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-3 text-outline pointer-events-none text-[20px]">unfold_more</span>
+</div>
+<span class="font-body-sm text-[11px] text-on-surface-variant mt-1 block" id="priceUnitHint">Locked to 'fixed' for one-time sales.</span>
+</div>
+<!-- Trade For Field (Conditional on 'trade') -->
+<div class="sm:col-span-12 hidden" id="tradeForWrapper">
+<div class="p-space-md rounded-lg bg-secondary-container/20 border-l-4 border-secondary-container">
+<label class="block font-label-lg text-label-lg text-primary font-bold mb-1.5" for="tradeForInput">
+                  What are you looking to trade for? <span class="text-danger-alert">*</span>
+</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-secondary text-[20px]">swap_horizontal_circle</span>
+<input class="w-full pl-10 pr-4 py-2.5 rounded-lg bg-surface-container-lowest font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none shadow-sm" id="tradeForInput" name="tradeFor" placeholder="e.g. TI-84 Plus CE Calculator, or Drawing Tablet with Stylus, or COMP 100 notes" type="text"/>
+</div>
+<p class="font-body-sm text-[12px] text-on-surface-variant mt-1.5">
+<strong>Strict College Rule:</strong> Cash transfers are prohibited on Trade listings. Specify your required barter item or peer service.
+                </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Description & Media -->
+<section class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+<span class="font-label-md text-label-md text-primary font-bold uppercase tracking-wider">04 • Content &amp; Imagery</span>
+<h2 class="font-headline-sm text-headline-sm text-primary mb-space-md">Description &amp; Campus Photos</h2>
+<!-- Description Textarea -->
+<div class="mb-space-lg">
+<div class="flex items-center justify-between mb-1.5">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold" for="listingDescription">
+                Item Description <span class="text-danger-alert">*</span>
+</label>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Min. 20 words recommended</span>
+</div>
+<textarea class="w-full px-space-md py-space-sm rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest shadow-sm leading-relaxed" id="listingDescription" placeholder="Describe exact condition, edition year, lab code activation status, any highlighting or wear, or service scope (hours, availability during finals)..." required="" rows="5"></textarea>
+</div>
+<!-- Multi-Image Dropzone & Thumbnail Slots -->
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface font-semibold mb-1.5">
+              Listing Media (Upload up to 5 photos)
+            </label>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-sm">
+              Clear photos taken on campus or under natural daylight attract 3x faster student inquiries.
+            </p>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-sm mb-space-sm" id="mediaPreviewGrid">
+<!-- Slot 1: Active Thumbnail Preview -->
+<div class="relative group rounded-lg overflow-hidden bg-surface-container aspect-square shadow-sm">
+<img class="w-full h-full object-cover" data-alt="A clean student textbook titled Database Concepts placed neatly on a modern study table at Centennial College library with soft diffused daylight and academic surroundings in deep navy and clean white tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDU_Hyfbke0dBOjk2pHZSLfyM1Ppv25qQNcoPprbc8tUcmUjNTo8Jcq4DO4VhXijR_zytwQu0J5yW9tAvPbIPX6hHdDULJCSGOKbVR6_iy17_oZNNgNZK7tmaqcrinuJBmAnntGwHU_qzuJku9aWOUrE3lh_YdksI-ZfLR0uvls1Jdxyfnjd_HH9Sa2xiOsJewtX49h33-nuzrsUrmTYXtJD71P1c63bp9uYhylkunw"/>
+<span class="absolute top-1.5 left-1.5 px-2 py-0.5 rounded bg-primary/90 text-on-primary font-label-md text-[10px] font-bold">Cover</span>
+<button class="absolute top-1.5 right-1.5 w-6 h-6 rounded-full bg-inverse-surface/80 text-inverse-on-surface flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity" type="button">
+<span class="material-symbols-outlined text-[14px]">close</span>
+</button>
+</div>
+<!-- Slot 2: Active Thumbnail Preview -->
+<div class="relative group rounded-lg overflow-hidden bg-surface-container aspect-square shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Close up view of the textbook spine and ISBN barcode clearly readable, resting on a study desk with notebook and blue ballpoint pen in soft focus." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPt-_hryN3BMZCX_nTYTv70M8FCG5hklecJQbnuXnkVD_spQPP8nE9MOE9v5Wod8fM4HMnismvTzn49NzhZID4rBkD-LEU0_gkhtzlzG3qadlqWXIGoZ05_GDQhDFfI-Cv_VndAirAw5xODvk-wEVRLyUsU8MvRsR7YZXI75nnGknOTXA7r44sYH0vyiph_xBQ761tUmNRCIGcm1RV13VKg6qyWKosKp71eUQkdDYv"/>
+<button class="absolute top-1.5 right-1.5 w-6 h-6 rounded-full bg-inverse-surface/80 text-inverse-on-surface flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity" type="button">
+<span class="material-symbols-outlined text-[14px]">close</span>
+</button>
+</div>
+<!-- Slot 3: Upload Trigger Card -->
+<div class="border-2 border-dashed border-outline-variant/60 rounded-lg aspect-square flex flex-col items-center justify-center p-3 text-center cursor-pointer hover:bg-surface-container-low transition-colors group">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors text-[28px]">add_photo_alternate</span>
+<span class="font-label-md text-[11px] text-on-surface-variant group-hover:text-on-surface font-semibold mt-1">Upload More</span>
+<span class="font-body-sm text-[9px] text-outline">JPG, PNG (Max 8MB)</span>
+</div>
+<!-- Slot 4: Empty Slot -->
+<div class="border-2 border-dashed border-outline-variant/30 rounded-lg aspect-square flex flex-col items-center justify-center p-3 text-center bg-surface-container-low/40">
+<span class="material-symbols-outlined text-outline/50 text-[24px]">image</span>
+<span class="font-label-md text-[10px] text-outline/70 mt-1">Slot 4</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Campus Location & Safe Meetup -->
+<section class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+<div class="flex items-center justify-between mb-space-sm">
+<div>
+<span class="font-label-md text-label-md text-primary font-bold uppercase tracking-wider">05 • Physical Exchange</span>
+<h2 class="font-headline-sm text-headline-sm text-primary">Centennial Campus Meetup</h2>
+</div>
+<span class="material-symbols-outlined text-verified-teal">location_on</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+            For personal security, all ColtCart transactions must take place inside official designated Campus Safe Exchange Zones monitored by campus security.
+          </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md mb-space-md">
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface font-semibold mb-1.5" for="campusSelect">
+                Primary Campus Location <span class="text-danger-alert">*</span>
+</label>
+<div class="relative">
+<select class="w-full px-space-md py-2.5 rounded-lg bg-surface-container-low font-body-md text-body-md text-on-surface focus:outline-none appearance-none cursor-pointer shadow-sm" id="campusSelect" name="campusLocation" required="">
+<option selected="" value="Progress Campus (Student Centre Hub)">Progress Campus - Student Centre (Main Hub)</option>
+<option value="Progress Campus (Library &amp; Commons)">Progress Campus - L-Block Library Commons</option>
+<option value="Ashtonbee Campus (Main Foyer)">Ashtonbee Campus - Main Campus Foyer &amp; Security Desk</option>
+<option value="Morningside Campus (Health Sciences Hub)">Morningside Campus - Main Atrium</option>
+<option value="Story Arts Centre (SAC Atrium)">Story Arts Centre (SAC) - Front Atrium</option>
+<option value="Downsview Aerospace (Hangar Entrance)">Downsview Campus - Main Lobby Entrance</option>
+<option value="Scarborough Centre TTC Station">Nearby Transit - Scarborough Town Centre Station</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-3 text-outline pointer-events-none text-[20px]">expand_more</span>
+</div>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface font-semibold mb-1.5">
+                Listing Availability Status
+              </label>
+<div class="flex items-center gap-space-sm h-[44px] px-space-md rounded-lg bg-surface-container-low">
+<span class="w-2.5 h-2.5 rounded-full bg-verified-teal animate-pulse"></span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Available for Pickup</span>
+<span class="ml-auto font-body-sm text-[11px] text-on-surface-variant">Default status</span>
+</div>
+</div>
+</div>
+<!-- Safe Meetup Map Context / Banner -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col sm:flex-row items-center gap-space-md">
+<div class="w-12 h-12 rounded-full bg-verified-teal/15 text-verified-teal flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">verified_user</span>
+</div>
+<div class="flex-1">
+<h3 class="font-label-lg text-label-lg text-primary font-bold">Designated Campus Safe Zone Recommended</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Both parties are protected by security camera coverage at the Progress Campus Student Centre desk. Always inspect textbooks and test electronics on-site prior to final handover.
+              </p>
+</div>
+<a class="px-3 py-1.5 rounded-lg bg-surface-container-lowest text-primary hover:bg-surface font-label-md text-label-md font-bold shrink-0 transition-colors shadow-sm" href="#">
+              View Zone Map
+            </a>
+</div>
+</section>
+</div>
+<!-- Right Column: Verification, Rules, Dynamic Preview & Action Cards (4 cols) -->
+<div class="lg:col-span-4 flex flex-col gap-space-lg">
+<!-- 7. Verified Student Seller Card -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+<div class="flex items-center gap-2 mb-space-md">
+<span class="material-symbols-outlined text-verified-teal text-[20px]" style="font-variation-settings: 'FILL' 1;">badge</span>
+<span class="font-label-md text-label-md text-primary font-bold uppercase tracking-wider">Seller Credentials</span>
+</div>
+<div class="flex items-center gap-space-md pb-space-md">
+<div class="relative">
+<img class="w-14 h-14 rounded-full object-cover" data-alt="A portrait of a verified Centennial College software engineering student smiling with campus credentials wearing modern casual collegiate clothing in a bright studio lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB68gWAi6Ht6VUDX3RM2VLcl9GOjPmxu-DHlPBHyNt3ES2H5msm_L-rF7Sc3prTpwbHsrgK2r0586Yodyp9W4_r41F_Yldh4H8A0bhSDpxKrz6XOUqE-Zfz8qa2yXQuGn3scmDxkzH_Qu3ZzReWnrydjo5DCqrxiOyp_dsNi0eL3F_3kMbfzBXhEBbRh_OlZ0fWXFrPMkZ6y7J_W54mBD1GTSNqWvKpgmAqBfq8QOf5"/>
+<span class="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-verified-teal text-surface flex items-center justify-center">
+<span class="material-symbols-outlined text-[12px]" style="font-variation-settings: 'FILL' 1;">check</span>
+</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-sm text-[16px] font-bold text-on-surface truncate">Marcus Chen</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Software Engineering Tech (Fast-Track)</span>
+<span class="font-label-md text-[11px] text-verified-teal font-semibold flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">stars</span>
+                4.95 Rating • 18 Past Exchanges
+              </span>
+</div>
+</div>
+<div class="pt-space-sm flex flex-col gap-2 font-body-sm text-body-sm text-on-surface-variant">
+<div class="flex items-center justify-between">
+<span>Collegiate Email</span>
+<span class="font-semibold text-on-surface">mchen***@my.centennialcollege.ca</span>
+</div>
+<div class="flex items-center justify-between">
+<span>Primary Hub</span>
+<span class="font-semibold text-on-surface">Progress Campus</span>
+</div>
+<div class="flex items-center justify-between">
+<span>Average Response</span>
+<span class="font-semibold text-on-surface">&lt; 15 mins</span>
+</div>
+</div>
+</div>
+<!-- Dynamic Listing Summary Preview Card -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-md text-label-md text-primary font-bold uppercase tracking-wider">Live Preview Card</span>
+<span class="font-label-md text-[11px] px-2 py-0.5 rounded-full bg-campus-gold/20 text-on-surface font-bold">Realtime</span>
+</div>
+<!-- Mini Card Replica matching marketplace layout -->
+<div class="rounded-lg overflow-hidden bg-surface-container-low shadow-sm">
+<div class="relative aspect-[4/3] bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Marketplace listing preview card cover photo showing a clean college textbook on an organized desk with modern collegiate atmosphere in teal and navy lighting accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgWaMR04gY_-pcGPH6JDoR3fzYfsy4utI1oBF8d9nnLOb-C0JRIljS_jNkKwtsSjd5FWnJDlNOPaD4GNyaz3l08TOg9smoYY2yIcP1Yl8ZJ5fLNOsaneFGanbXsTg7BX3bG0jb4iqXe7YLzZY2E3bauaAAbhSQtv-BdRwsJCwhRaMfcadW83mUqFvjgnlG_o9Bmkltg2PZVkDGD8yhPMfBuAasadQ6cS7bdTjwx7z5"/>
+<span class="absolute top-2 left-2 px-2 py-0.5 rounded bg-surface/90 text-primary font-label-md text-[11px] font-bold shadow-sm capitalize" id="previewConditionTag">
+                New
+              </span>
+<span class="absolute top-2 right-2 px-2 py-0.5 rounded bg-primary text-on-primary font-label-md text-[10px] font-bold shadow-sm uppercase" id="previewTypeTag">
+                Sale
+              </span>
+</div>
+<div class="p-space-md flex flex-col gap-1.5">
+<div class="flex items-baseline justify-between">
+<span class="font-price-tag text-price-tag text-primary" id="previewPrice">CA$ 0.00</span>
+<span class="font-label-md text-[11px] text-on-surface-variant uppercase font-medium" id="previewCategory">Textbook</span>
+</div>
+<h3 class="font-headline-sm text-[15px] font-bold text-on-surface line-clamp-2" id="previewTitle">
+                COMP 214 Textbook - Database Concepts 8th Ed
+              </h3>
+<div class="pt-1 flex items-center gap-1.5 text-on-surface-variant font-label-md text-[11px]">
+<span class="material-symbols-outlined text-[14px] text-verified-teal">location_on</span>
+<span class="truncate" id="previewLocation">Progress Campus</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Academic & Safety Checklist -->
+<div class="bg-surface-container-low p-space-md rounded-xl">
+<h3 class="font-label-lg text-label-lg text-primary font-bold flex items-center gap-1.5 mb-2">
+<span class="material-symbols-outlined text-[18px] text-campus-gold">verified</span>
+            Centennial Marketplace Honor Code
+          </h3>
+<ul class="flex flex-col gap-2 font-body-sm text-[12px] text-on-surface-variant">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-verified-teal text-[16px] mt-0.5">check_circle</span>
+<span>Only genuine study supplies, equipment, and peer-to-peer services allowed.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-verified-teal text-[16px] mt-0.5">check_circle</span>
+<span>Barter items in 'Trade' mode must not negotiate supplementary off-platform cash.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-verified-teal text-[16px] mt-0.5">check_circle</span>
+<span>Meet during regular campus operating hours inside staffed collegiate halls.</span>
+</li>
+</ul>
+</div>
+<!-- 8. Submission Actions Box -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-md flex flex-col gap-space-sm sticky top-24">
+<button class="w-full h-12 rounded-lg bg-secondary-container hover:bg-secondary-fixed text-primary font-headline-sm text-label-lg font-bold shadow-sm transition-all flex items-center justify-center gap-2 cursor-pointer" id="submitPublishBtn" type="submit">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">rocket_launch</span>
+<span>+ Publish Listing Now</span>
+</button>
+<button class="w-full h-11 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface font-label-lg text-label-lg font-semibold transition-colors flex items-center justify-center gap-2" onclick="handleDraftSave()" type="button">
+<span class="material-symbols-outlined text-[18px]">bookmark</span>
+<span>Save as Draft</span>
+</button>
+<p class="font-body-sm text-[11px] text-center text-on-surface-variant mt-1">
+            Listings are instant upon validation and immediately visible across the ColtCart campus network.
+          </p>
+</div>
+</div>
+</form>
+</div>
+<!-- Inline Script handling real-time schema validation & interaction rules -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Transaction Type logic & schema validation
+      const typeLabels = document.querySelectorAll('#listingTypeSelector label');
+      const typeNoticeText = document.getElementById('listingTypeNoticeText');
+      const priceInput = document.getElementById('priceInput');
+      const priceUnitSelect = document.getElementById('priceUnitSelect');
+      const tradeForWrapper = document.getElementById('tradeForWrapper');
+      const tradeForInput = document.getElementById('tradeForInput');
+      const priceFieldWrapper = document.getElementById('priceFieldWrapper');
+      const priceUnitWrapper = document.getElementById('priceUnitWrapper');
+      const priceRequiredMarker = document.getElementById('priceRequiredMarker');
+      const priceFieldHint = document.getElementById('priceFieldHint');
+      const previewTypeTag = document.getElementById('previewTypeTag');
+      const previewPrice = document.getElementById('previewPrice');
+
+      const notices = {
+        sale: '<strong>Sale Listing:</strong> Specify a direct CAD price. Transactions use fixed pricing by default.',
+        rent: '<strong>Rental Listing:</strong> Choose a billing cadence (hour, day, week, month) for equipment, textbooks, or calculators.',
+        trade: '<strong>Trade Listing:</strong> Zero cash allowed! Price is strictly locked to CA$0. Clearly describe the item or service you want in barter exchange.',
+        service: '<strong>Service Listing:</strong> Perfect for tutoring, code debugging, photo sessions, or move-in help. Choose fixed or hourly rate.'
+      };
+
+      typeLabels.forEach(label => {
+        label.addEventListener('click', () => {
+          const type = label.dataset.type;
+          
+          // Style pills
+          typeLabels.forEach(l => {
+            l.className = 'relative flex flex-col p-space-md rounded-lg cursor-pointer transition-all bg-surface-container-low text-on-surface hover:bg-surface-container';
+            const check = l.querySelector('.type-check');
+            if (check) check.classList.add('opacity-0');
+          });
+
+          label.className = 'relative flex flex-col p-space-md rounded-lg cursor-pointer transition-all bg-primary text-on-primary shadow-sm';
+          const currentCheck = label.querySelector('.type-check');
+          if (currentCheck) currentCheck.classList.remove('opacity-0');
+
+          // Notice update
+          typeNoticeText.innerHTML = notices[type] || notices.sale;
+          previewTypeTag.textContent = type.toUpperCase();
+
+          // Schema conditional behavior
+          if (type === 'trade') {
+            priceInput.value = '0.00';
+            priceInput.disabled = true;
+            priceInput.required = false;
+            priceFieldWrapper.classList.add('opacity-50');
+            priceRequiredMarker.classList.add('hidden');
+            priceFieldHint.textContent = 'Locked to CA$0 for trade items per campus guidelines.';
+
+            priceUnitSelect.disabled = true;
+            priceUnitWrapper.classList.add('opacity-50');
+
+            tradeForWrapper.classList.remove('hidden');
+            tradeForInput.required = true;
+            previewPrice.textContent = 'Trade Exchange';
+          } else if (type === 'sale') {
+            priceInput.disabled = false;
+            priceInput.required = true;
+            priceFieldWrapper.classList.remove('opacity-50');
+            priceRequiredMarker.classList.remove('hidden');
+            priceFieldHint.textContent = 'Students typically price textbooks 30-50% below bookstore.';
+
+            priceUnitSelect.value = 'fixed';
+            priceUnitSelect.disabled = true;
+            priceUnitWrapper.classList.add('opacity-50');
+
+            tradeForWrapper.classList.add('hidden');
+            tradeForInput.required = false;
+            previewPrice.textContent = 'CA$ ' + (parseFloat(priceInput.value) || 0).toFixed(2);
+          } else if (type === 'rent' || type === 'service') {
+            priceInput.disabled = false;
+            priceInput.required = true;
+            priceFieldWrapper.classList.remove('opacity-50');
+            priceRequiredMarker.classList.remove('hidden');
+
+            priceUnitSelect.disabled = false;
+            priceUnitWrapper.classList.remove('opacity-50');
+            if (priceUnitSelect.value === 'fixed' && type === 'rent') {
+              priceUnitSelect.value = 'day';
+            }
+
+            tradeForWrapper.classList.add('hidden');
+            tradeForInput.required = false;
+            const cadence = priceUnitSelect.value === 'fixed' ? '' : '/' + priceUnitSelect.value;
+            previewPrice.textContent = 'CA$ ' + (parseFloat(priceInput.value) || 0).toFixed(2) + cadence;
+          }
+        });
+      });
+
+      // 2. Title Character Counter & Preview
+      const listingTitle = document.getElementById('listingTitle');
+      const titleCounter = document.getElementById('titleCounter');
+      const previewTitle = document.getElementById('previewTitle');
+
+      listingTitle.addEventListener('input', (e) => {
+        const len = e.target.value.length;
+        titleCounter.textContent = len;
+        previewTitle.textContent = e.target.value.trim() || 'COMP 214 Textbook - Database Concepts 8th Ed';
+      });
+
+      // 3. Category selector & Textbook conditional reveal
+      const categoryBtns = document.querySelectorAll('.category-btn');
+      const selectedCategoryInput = document.getElementById('selectedCategoryInput');
+      const textbookFieldsContainer = document.getElementById('textbookFieldsContainer');
+      const previewCategory = document.getElementById('previewCategory');
+
+      // Select 'textbook' by default to showcase conditional fields
+      categoryBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          categoryBtns.forEach(b => {
+            b.className = 'category-btn flex items-center gap-2 p-2.5 rounded-lg bg-surface-container-low hover:bg-surface-container text-on-surface text-left transition-colors';
+          });
+          btn.className = 'category-btn flex items-center gap-2 p-2.5 rounded-lg bg-primary text-on-primary text-left transition-colors shadow-sm';
+          const val = btn.dataset.cat;
+          selectedCategoryInput.value = val;
+          previewCategory.textContent = val.toUpperCase();
+
+          if (val === 'textbook') {
+            textbookFieldsContainer.classList.remove('hidden');
+          } else {
+            textbookFieldsContainer.classList.add('hidden');
+          }
+        });
+      });
+
+      // Initialize textbook button state
+      const defaultTextbookBtn = document.querySelector('[data-cat="textbook"]');
+      if (defaultTextbookBtn) defaultTextbookBtn.click();
+
+      // 4. Condition Radios & Preview
+      const conditionRadios = document.querySelectorAll('input[name="condition"]');
+      const previewConditionTag = document.getElementById('previewConditionTag');
+      conditionRadios.forEach(radio => {
+        radio.addEventListener('change', (e) => {
+          previewConditionTag.textContent = e.target.value;
+        });
+      });
+
+      // 5. Price Real-time Mirroring
+      priceInput.addEventListener('input', (e) => {
+        const val = parseFloat(e.target.value) || 0;
+        const activeType = document.querySelector('input[name="listingType"]:checked').value;
+        if (activeType === 'trade') {
+          previewPrice.textContent = 'Trade Exchange';
+        } else {
+          const unit = priceUnitSelect.value;
+          const cadence = (unit === 'fixed' || activeType === 'sale') ? '' : '/' + unit;
+          previewPrice.textContent = 'CA$ ' + val.toFixed(2) + cadence;
+        }
+      });
+
+      priceUnitSelect.addEventListener('change', () => {
+        const val = parseFloat(priceInput.value) || 0;
+        const activeType = document.querySelector('input[name="listingType"]:checked').value;
+        if (activeType !== 'trade') {
+          const unit = priceUnitSelect.value;
+          const cadence = unit === 'fixed' ? '' : '/' + unit;
+          previewPrice.textContent = 'CA$ ' + val.toFixed(2) + cadence;
+        }
+      });
+
+      // 6. Campus Location Selector Mirror
+      const campusSelect = document.getElementById('campusSelect');
+      const previewLocation = document.getElementById('previewLocation');
+      campusSelect.addEventListener('change', (e) => {
+        const shortName = e.target.value.split('-')[0].trim();
+        previewLocation.textContent = shortName;
+      });
+
+      // Form Handling Mock
+      window.handleFormSubmit = () => {
+        const submitBtn = document.getElementById('submitPublishBtn');
+        submitBtn.innerHTML = '<span class="material-symbols-outlined text-[20px] animate-spin">progress_activity</span><span>Publishing Listing...</span>';
+        submitBtn.disabled = true;
+
+        setTimeout(() => {
+          submitBtn.className = 'w-full h-12 rounded-lg bg-verified-teal text-surface font-headline-sm text-label-lg font-bold shadow-sm transition-all flex items-center justify-center gap-2';
+          submitBtn.innerHTML = '<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: \'FILL\' 1;">check_circle</span><span>Listing Published Live!</span>';
+        }, 800);
+      };
+
+      window.handleDraftSave = () => {
+        alert('Listing saved as Draft in your student account.');
+      };
+    });
+  </script>
+</div></main><footer class="w-full bg-surface-container-low mt-space-2xl border-t border-outline-variant/30"><div class="max-w-[1280px] mx-auto px-margin-desktop py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-xl mb-space-xl"><div class="lg:col-span-2 flex flex-col gap-space-sm"><div class="flex items-center gap-2"><img alt="ColtCart Logo" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDHo0QR1ejtpDfjISbOdk2ZYNVP91LssMu_Dhs5mqgEBbefW_K3ufQIZJ8e_KBvv_xp1aGBw4npj1lYYBMCu6FwV1cxrb5ssAfrdCtYJ84XghutNVnr920cITmfXdkgPszbYM7aZJoN1Lz41MOpjSSD0qSWP6LDnE18v9vRZgweb7N7Z11xOkn_wk175zReauVybpCScotvoKtBCd_02SPhTvQUeA40KzJOP6W4LcTT"/><span class="font-headline-sm text-headline-sm text-primary font-bold">Colt<span class="text-verified-teal">Cart</span></span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-sm">The verified student-to-student marketplace exclusively for Centennial College. Secure campus exchanges, peer-evaluated textbooks, and collegiate community gear.</p><div class="flex items-center gap-space-sm pt-space-xs"><div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-verified-teal/10 text-verified-teal font-label-md text-label-md font-semibold"><span class="material-symbols-outlined text-[16px]">shield</span>SSO Protected Transactions</div></div></div><div><h4 class="font-label-lg text-label-lg text-primary font-bold mb-space-sm">Centennial Campuses</h4><ul class="flex flex-col gap-2 font-body-md text-body-md text-on-surface-variant"><li><a class="hover:text-primary transition-colors" href="#">Progress Campus (Main Hub)</a></li><li><a class="hover:text-primary transition-colors" href="#">Ashtonbee Campus</a></li><li><a class="hover:text-primary transition-colors" href="#">Morningside Campus</a></li><li><a class="hover:text-primary transition-colors" href="#">Story Arts Centre (SAC)</a></li><li><a class="hover:text-primary transition-colors" href="#">Downsview Aerospace</a></li></ul></div><div><h4 class="font-label-lg text-label-lg text-primary font-bold mb-space-sm">Student Marketplace</h4><ul class="flex flex-col gap-2 font-body-md text-body-md text-on-surface-variant"><li><a class="hover:text-primary transition-colors" href="#">Textbooks &amp; Course Notes</a></li><li><a class="hover:text-primary transition-colors" href="#">Laptops &amp; Tech Supplies</a></li><li><a class="hover:text-primary transition-colors" href="#">Uniforms &amp; Lab Coats</a></li><li><a class="hover:text-primary transition-colors" href="#">Student Housing &amp; Sublets</a></li><li><a class="hover:text-primary transition-colors" href="#">Peer Tutoring &amp; Services</a></li></ul></div><div><h4 class="font-label-lg text-label-lg text-primary font-bold mb-space-sm">Safety &amp; Policies</h4><ul class="flex flex-col gap-2 font-body-md text-body-md text-on-surface-variant"><li><a class="hover:text-primary transition-colors" href="#">Designated Safe Meetup Spots</a></li><li><a class="hover:text-primary transition-colors" href="#">Campus Security Contacts</a></li><li><a class="hover:text-primary transition-colors" href="#">Centennial Honor Code</a></li><li><a class="hover:text-primary transition-colors" href="#">Prohibited Items Guide</a></li><li><a class="hover:text-primary transition-colors" href="#">Report a Listing</a></li></ul></div></div><div class="pt-space-lg border-t border-outline-variant/30 flex flex-col sm:flex-row items-center justify-between gap-space-sm text-on-surface-variant font-body-sm text-body-sm"><p>© 2025 ColtCart. Designed for students of Centennial College. All collegiate identities authenticated via myCentennial.</p><div class="flex items-center gap-space-lg"><span>Terms of Service</span><span>Privacy Standards</span><span>Student Accessibility</span></div></div></div></footer></body></html>
