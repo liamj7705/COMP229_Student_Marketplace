@@ -35,7 +35,7 @@ app.get('/', (req, res) => {
   res.json({
     message: 'Welcome to the ColtCart API - Centennial College Student Marketplace',
     status: 'running',
-    version: '1.1.0',
+    version: '1.2.0',
   });
 });
 

@@ -7,7 +7,7 @@ describe('Health check (GET /)', () => {
     expect(res.status).toBe(200);
     expect(res.body.status).toBe('running');
     expect(res.body.message).toMatch(/ColtCart API/);
-    expect(res.body.version).toBe('1.1.0');
+    expect(res.body.version).toBe('1.2.0');
   });
 
   test('returns 404 for a route that does not exist', async () => {
