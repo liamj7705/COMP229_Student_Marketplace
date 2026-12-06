@@ -1,24 +1,18 @@
-# Backend CI/CD
-# CI: runs the backend unit tests on every pull request to main and on every push to main.
-# CD: when code is merged into main and the tests pass, it tells Render to deploy the new version.
+# ColtCart CI/CD
+# CI: runs backend unit tests and Cypress E2E tests on every pull request to main and push to main.
+# CD: when code is merged into main and all tests pass, it tells Render to deploy the new version.
 #
 # Setup (once): add a repository secret named RENDER_DEPLOY_HOOK
 # (GitHub repo > Settings > Secrets and variables > Actions > New repository secret)
 # with the Deploy Hook URL from Render (coltcart-backend > Settings > Deploy Hook).
 
-name: Backend CI/CD
+name: ColtCart CI/CD
 
 on:
   pull_request:
     branches: [main]
-    paths:
-      - 'backend/**'
-      - '.github/workflows/backend.yml'
   push:
     branches: [main]
-    paths:
-      - 'backend/**'
-      - '.github/workflows/backend.yml'
 
 jobs:
   test:
@@ -44,9 +38,50 @@ jobs:
       - name: Run unit tests
         run: npm test
 
+  e2e:
+    name: Run Cypress E2E tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Cache Cypress binary
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/Cypress
+          key: cypress-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+
+      - name: Install root packages (Cypress)
+        run: npm ci && npx cypress install
+
+      - name: Install backend packages
+        run: npm ci --prefix backend
+
+      - name: Install frontend packages
+        run: npm ci --legacy-peer-deps --prefix frontend
+
+      - name: Typecheck and build frontend
+        run: npm run lint --prefix frontend && npm run build
+
+      - name: Run Cypress E2E tests
+        run: npm run test:e2e
+
+      - name: Upload failure screenshots
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cypress-screenshots
+          path: cypress/screenshots
+          if-no-files-found: ignore
+
   deploy:
     name: Deploy to Render
-    needs: test # only deploy if the tests passed
+    needs: [test, e2e] # only deploy if both backend and E2E tests passed
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
