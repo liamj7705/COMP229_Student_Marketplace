@@ -30,14 +30,16 @@ app.use(
 app.use(compression()); // gzip responses so they download faster
 app.use(express.json({ limit: '10mb' }));
 
-// Health check
-app.get('/', (req, res) => {
+// Health check: always available at /api/health.
+// It is also shown at / when the React frontend has not been built (see below).
+const healthCheck = (req, res) => {
   res.json({
     message: 'Welcome to the ColtCart API - Centennial College Student Marketplace',
     status: 'running',
     version: '1.2.0',
   });
-});
+};
+app.get('/api/health', healthCheck);
 
 // Routes
 app.use('/api/auth', authRoutes);
@@ -59,9 +61,7 @@ if (fs.existsSync(frontendIndex)) {
     res.sendFile(frontendIndex);
   });
 } else {
-  app.get('/', (req, res) => {
-    res.json({ message: 'COLTCART API is running' });
-  });
+  app.get('/', healthCheck);
   app.use((req, res) => {
     res.status(404).json({ message: 'Route not found' });
   });
