@@ -1,8 +1,8 @@
 const { app, request } = require('./helpers');
 
-describe('Health check (GET /)', () => {
+describe('Health check (GET /api/health)', () => {
   test('returns the welcome message and API version', async () => {
-    const res = await request(app).get('/');
+    const res = await request(app).get('/api/health');
 
     expect(res.status).toBe(200);
     expect(res.body.status).toBe('running');
