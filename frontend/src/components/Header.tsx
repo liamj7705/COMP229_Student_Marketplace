@@ -91,7 +91,7 @@ export const Header: React.FC<HeaderProps> = ({
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-surface/95 backdrop-blur-md shadow-[0_1px_8px_rgba(0,46,86,0.06)]">
-      <div className="h-20 max-w-[1280px] mx-auto px-4 md:px-10 flex items-center justify-between gap-4 lg:gap-6">
+      <div className="h-20 max-w-[1440px] mx-auto px-4 md:px-8 flex items-center justify-between gap-3 lg:gap-5">
         {/* Brand & Campus Selector */}
         <div className="flex items-center gap-4 shrink-0">
           <button
@@ -172,7 +172,7 @@ export const Header: React.FC<HeaderProps> = ({
         </div>
 
         {/* Center Global Search */}
-        <div className="flex-1 max-w-md mx-auto hidden lg:block">
+        <div className="flex-1 min-w-0 max-w-xs 2xl:max-w-sm mx-auto hidden lg:block">
           <div className="relative flex items-center">
             <Search className="w-[18px] h-[18px] absolute left-3.5 text-outline pointer-events-none" />
             <input
@@ -202,7 +202,7 @@ export const Header: React.FC<HeaderProps> = ({
         </div>
 
         {/* Desktop Nav Links */}
-        <nav className="hidden 2xl:flex items-center gap-6 shrink-0">
+        <nav className="hidden 2xl:flex items-center gap-4 shrink-0">
           <button
             type="button"
             onClick={() => onNavigate('marketplace')}
