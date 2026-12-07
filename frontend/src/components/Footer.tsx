@@ -43,6 +43,10 @@ export const Footer: React.FC<FooterProps> = ({
               The verified student-to-student marketplace exclusively for Centennial College. Secure
               campus exchanges, peer-evaluated textbooks, and collegiate community gear.
             </p>
+            <p className="text-sm font-semibold text-verified-teal max-w-sm leading-relaxed">
+              New: ColtCart now supports buying, selling, renting and trading across all five
+              Centennial campuses.
+            </p>
             <div className="flex items-center gap-2 pt-1">
               <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-verified-teal/10 text-verified-teal text-xs font-semibold">
                 <Shield className="w-4 h-4" />
