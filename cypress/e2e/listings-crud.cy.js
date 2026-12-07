@@ -69,6 +69,8 @@ describe('Listings CRUD Lifecycle E2E', () => {
     cy.intercept('PUT', '/api/listings/*').as('updateListing');
 
     cy.visit('/');
+    // Wait until the session is restored, otherwise the app treats us as a guest
+    cy.get('header').contains('Alex Chen').should('be.visible');
     cy.get('header').contains('button', 'Post a Listing').click();
 
     // Select Trade listing type
@@ -83,7 +85,9 @@ describe('Listings CRUD Lifecycle E2E', () => {
     cy.contains('button', '+ Publish Listing Now').click();
     cy.wait('@createListing').its('response.statusCode').should('eq', 201);
 
-    cy.contains('USB-C Multiport Hub').should('be.visible').click();
+    // The list re-renders after publishing, so find the card again before clicking it
+    cy.contains('USB-C Multiport Hub').should('be.visible');
+    cy.contains('USB-C Multiport Hub').click();
     cy.contains('button', 'Mark Traded').click();
     cy.wait('@updateListing').its('response.statusCode').should('eq', 200);
     cy.contains('Listing marked as traded.').should('be.visible');
