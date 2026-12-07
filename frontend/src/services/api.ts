@@ -131,7 +131,7 @@ async function request<T>(path: string, options: RequestInit = {}): Promise<T> {
     });
   } catch {
     throw new ApiError(
-      'Unable to reach the ColtCart backend server. Make sure the backend is running on port 5000.',
+      'Unable to reach the ColtCart backend server. Make sure the backend is running on port 5050.',
       0
     );
   }

@@ -73,7 +73,7 @@ app.use((err, req, res, next) => {
   res.status(err.status || 500).json({ message: err.message || 'Server error' });
 });
 
-const PORT = process.env.PORT || 5000;
+const PORT = process.env.PORT || 5050;
 
 // Only connect and start listening when run directly (npm start / npm run dev).
 // Tests import the app without starting the server or touching the real database.
